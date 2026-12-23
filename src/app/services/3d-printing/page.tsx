@@ -27,7 +27,8 @@ export const metadata: Metadata = generateMetadata({
     'small batch manufacturing',
     '3D printing services',
     'One Buffalo Prints',
-    '1BfloPrints'
+    '1BfloPrints',
+    'Cold Front Forge'
   ],
   urlPath: '/services/3d-printing',
 });
@@ -60,10 +61,10 @@ const printingOfferings = [
   },
   {
     icon: faBoxOpen,
-    title: '1BfloPrints',
+    title: 'Cold Front Forge',
     description:
-      'Shop our own in-house catalog of custom toys, statues, and practical household mods. See something you like on our open-source repo? We can print and ship it to you.',
-    actionLink: 'https://github.com/OneBuffaloLabs/1BfloPrints',
+      'Browse our catalog of trading card gear, Buffalo prints, fidgets, and custom tools. Find a free design of ours—or anything else on MakerWorld, Printables, or Creality Cloud—and we\'ll print it and ship it straight to your door.',
+    actionLink: 'https://github.com/OneBuffaloLabs/ColdFrontForge',
     actionText: 'Browse the repo',
   },
 ];

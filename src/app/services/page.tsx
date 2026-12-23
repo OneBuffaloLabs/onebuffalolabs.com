@@ -94,6 +94,7 @@ const serviceCategories = [
       'Small Batch Production',
       'One Buffalo Prints Catalog',
       '1BfloPrints Catalog',
+      'Cold Front Forge Catalog',
     ],
     ctaText: 'Explore 3D Printing',
   },
